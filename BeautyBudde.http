@@ -1,0 +1,6 @@
+@BeautyBudde_HostAddress = http://localhost:5012
+
+GET {{BeautyBudde_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
